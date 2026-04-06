@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>AI Interview Coach (Ollama)</title>
+  <link rel="stylesheet" href="/static/styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Interview Coach</h1>
+
+    <div class="card">
+      <h2>ابدأ جلسة</h2>
+      <label>اسم الوظيفة</label>
+      <input id="jobTitle" placeholder="مثال: Data Analyst / Backend Engineer"/>
+
+      <label>المستوى</label>
+      <select id="level">
+        <option value="junior">Junior</option>
+        <option value="mid">Mid</option>
+        <option value="senior">Senior</option>
+      </select>
+
+      <button id="startBtn">Start</button>
+      <p class="muted" id="sessionInfo"></p>
+    </div>
+
+    <div class="card" id="qaCard" style="display:none;">
+      <h2>السؤال</h2>
+      <p id="questionText" class="question"></p>
+      <div class="meta"><span id="questionMeta"></span></div>
+
+      <label>إجابتك</label>
+      <textarea id="answerBox" rows="7" placeholder="اكتب إجابتك هنا..."></textarea>
+
+      <button id="submitBtn">Submit Answer</button>
+      <p class="muted" id="status"></p>
+    </div>
+
+    <div class="card" id="resultCard" style="display:none;">
+      <h2>التقييم</h2>
+      <p><b>Score:</b> <span id="score"></span>/10</p>
+
+      
+
+      <h3>Rubric</h3>
+      <ul id="rubric"></ul>
+
+      <h3>نقاط قوة</h3>
+      <ul id="strengths"></ul>
+
+      <h3>تحسينات</h3>
+      <ul id="improvements"></ul>
+
+      <button id="improveBtn">Show Improved Answer</button>
+
+      <h3>إجابة أفضل (مثال)</h3>
+      <pre id="betterAnswer"></pre>
+
+      <button id="nextBtn">Next Question</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

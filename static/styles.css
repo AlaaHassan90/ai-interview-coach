@@ -1,0 +1,18 @@
+body { font-family: system-ui, Arial; background:#0b0f17; color:#e8eefc; margin:0; }
+.container { max-width: 920px; margin: 24px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; }
+.card { background:#111a2b; border:1px solid #223150; border-radius:14px; padding:16px; margin: 12px 0; }
+label { display:block; margin-top:10px; opacity:.9; }
+input, select, textarea {
+  width:100%; margin-top:6px; padding:10px; border-radius:10px;
+  border:1px solid #2b3b62; background:#0b1222; color:#e8eefc;
+}
+button {
+  margin-top:12px; padding:10px 14px; border-radius:12px; border:0;
+  background:#2c7efc; color:white; cursor:pointer; font-weight:600;
+}
+button:disabled { opacity:.6; cursor:not-allowed; }
+.muted { opacity:.7; }
+.question { font-size: 1.15rem; line-height:1.6; }
+.meta { opacity:.8; margin: 8px 0 0; }
+pre { white-space: pre-wrap; background:#0b1222; border:1px solid #2b3b62; padding:12px; border-radius:12px; }
